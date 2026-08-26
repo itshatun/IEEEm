@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECH DETECTIVE | IEEE TU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="grid-bg"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="ieee-mark">IEEE</div>
+      <div>
+        <strong>IEEE TU</strong>
+        <span data-en="STUDENT BRANCH" data-ar="الفرع الطلابي">STUDENT BRANCH</span>
+      </div>
+    </div>
+    <button id="langBtn" class="ghost-btn">العربية</button>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section id="intro" class="screen active">
+      <div class="intro-card">
+        <div class="badge">🕵🏻‍♀️ <span data-en="CASE FILE" data-ar="ملف القضية">CASE FILE</span></div>
+        <div class="case-number">#017</div>
+        <h1 data-en="TECH DETECTIVE" data-ar="المحقق التقني">TECH DETECTIVE</h1>
+        <p class="lead" data-en="A problem happened inside IEEE TU. The clues are scattered. Can you find what really happened?"
+           data-ar="حدثت مشكلة داخل IEEE TU، والأدلة متفرقة. هل تستطيع اكتشاف ما حدث فعلًا؟">
+          A problem happened inside IEEE TU. The clues are scattered. Can you find what really happened?
+        </p>
+
+        <div class="mission-preview">
+          <div><span>01</span><b data-en="Inspect" data-ar="افحص">Inspect</b><small data-en="Collect clues" data-ar="اجمع الأدلة">Collect clues</small></div>
+          <div><span>02</span><b data-en="Connect" data-ar="اربط">Connect</b><small data-en="Find the pattern" data-ar="اكتشف الرابط">Find the pattern</small></div>
+          <div><span>03</span><b data-en="Solve" data-ar="حل">Solve</b><small data-en="Name the cause" data-ar="حدد السبب">Name the cause</small></div>
+        </div>
+
+        <button id="startBtn" class="primary-btn" data-en="START INVESTIGATION" data-ar="ابدأ التحقيق">START INVESTIGATION</button>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="game" class="screen">
+      <div class="game-head">
+        <div>
+          <div class="eyebrow" data-en="ACTIVE INVESTIGATION" data-ar="التحقيق الجاري">ACTIVE INVESTIGATION</div>
+          <h2 id="caseTitle">THE MISSING PRESENTATION</h2>
+        </div>
+        <div class="stats">
+          <div><span data-en="TIME" data-ar="الوقت">TIME</span><strong id="timer">60</strong></div>
+          <div><span data-en="CLUES" data-ar="الأدلة">CLUES</span><strong id="clueCount">0/4</strong></div>
+          <div><span data-en="SCORE" data-ar="النقاط">SCORE</span><strong id="score">0</strong></div>
+        </div>
+      </div>
+
+      <div class="progress"><i id="progressBar"></i></div>
+
+      <div class="briefing panel">
+        <div class="panel-label">📁 <span data-en="INCIDENT REPORT" data-ar="تقرير الحادثة">INCIDENT REPORT</span></div>
+        <p id="briefingText"></p>
+      </div>
+
+      <div class="clue-grid" id="clueGrid"></div>
+
+      <div id="solveArea" class="solve-area panel">
+        <div class="panel-label">🔎 <span data-en="FINAL DEDUCTION" data-ar="الاستنتاج النهائي">FINAL DEDUCTION</span></div>
+        <p data-en="You have enough evidence. What caused the incident?"
+           data-ar="لديك أدلة كافية. ما سبب الحادثة؟">You have enough evidence. What caused the incident?</p>
+        <div id="answers" class="answers"></div>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section id="result" class="screen">
+      <div class="result-card">
+        <div id="resultIcon" class="result-icon">🕵🏻‍♀️</div>
+        <div class="badge" id="resultBadge">CASE CLOSED</div>
+        <h2 id="resultTitle">Case solved!</h2>
+        <p id="resultText"></p>
+        <div class="result-score"><span data-en="FINAL SCORE" data-ar="النتيجة النهائية">FINAL SCORE</span><strong id="finalScore">0</strong></div>
+        <div id="evidenceSummary" class="evidence-summary"></div>
+        <button id="againBtn" class="primary-btn" data-en="NEW CASE" data-ar="قضية جديدة">NEW CASE</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>IEEE TU • <span data-en="Student Branch" data-ar="الفرع الطلابي">Student Branch</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
